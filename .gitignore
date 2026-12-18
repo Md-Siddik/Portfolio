@@ -1,0 +1,22 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+/build
+
+# production
+*.tsbuildinfo
+next-env.d.ts
+
+# env files
+.env*
+
+# misc
+.DS_Store
+*.pem
+.vercel
+
+# personal documents
+/Images/
